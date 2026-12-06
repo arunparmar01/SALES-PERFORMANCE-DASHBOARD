@@ -4,13 +4,18 @@
   <b>📊 An interactive Excel dashboard for exploring beverage sales, operating profit, and sales performance.</b>
 </p>
 
----
-
 ## 🌟 Project Overview
 
 This project presents a **Sales Performance Dashboard** built in Microsoft Excel. It transforms retail beverage sales data into a clear visual summary, helping users understand sales performance across retailers, regions, beverage brands, delivery companies, and states.
 
 The dashboard combines KPI cards, PivotTables, and charts to make key business information easier to explore.
+
+## 📊 Dashboard Preview
+
+<p align="center">
+  <img src="./sales-dashboard.png" alt="Sales Performance Dashboard" width="100%">
+</p>
+
 
 ## 🎯 Objectives
 
