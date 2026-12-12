@@ -116,6 +116,10 @@ The `Data` worksheet contains retail beverage sales records with these fields:
 
 **Arun Parmar**
 
+parmararun5503@gmail.com
+
++91-8221031304
+
 📌 Excel Dashboard Project  
 💼 Interests: Data Analytics | Excel | Data Visualization
 
